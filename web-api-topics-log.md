@@ -30,4 +30,5 @@
 - 2026-11-27: [UX 향상 API] Web Animations API
 - 2026-11-28: [미디어/기타 API] Canvas API
 - 2026-11-29: [미디어/기타 API] Web Speech API
+- 2026-11-30: [미디어/기타 API] Payment Request API
 
