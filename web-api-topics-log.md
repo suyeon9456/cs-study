@@ -32,4 +32,5 @@
 - 2026-11-29: [미디어/기타 API] Web Speech API
 - 2026-11-30: [미디어/기타 API] Payment Request API
 - 2026-12-01: [미디어/기타 API] Gamepad API
+- 2026-12-02: [핵심 필수 API 2회차] Fetch API (CORS/캐시/스트리밍 업로드 심화)
 
