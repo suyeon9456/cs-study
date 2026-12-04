@@ -35,4 +35,5 @@
 - 2026-12-02: [핵심 필수 API 2회차] Fetch API (CORS/캐시/스트리밍 업로드 심화)
 - 2026-12-03: [핵심 필수 API 2회차] DOM API (레이아웃 스래싱/Shadow DOM/innerHTML 보안 심화)
 - 2026-12-04: [핵심 필수 API 2회차] URL API (URLPattern/인코딩 차이/Blob URL/IDN 심화)
+- 2026-12-05: [핵심 필수 API 2회차] Web Storage API (iframe 격리/스토리지 파티셔닝/쿼터/배치 쓰기 심화)
 
