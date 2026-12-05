@@ -36,4 +36,5 @@
 - 2026-12-03: [핵심 필수 API 2회차] DOM API (레이아웃 스래싱/Shadow DOM/innerHTML 보안 심화)
 - 2026-12-04: [핵심 필수 API 2회차] URL API (URLPattern/인코딩 차이/Blob URL/IDN 심화)
 - 2026-12-05: [핵심 필수 API 2회차] Web Storage API (iframe 격리/스토리지 파티셔닝/쿼터/배치 쓰기 심화)
+- 2026-12-06: [핵심 필수 API 2회차] History API (Navigation API intercept/히스토리 스택 절단/bfcache 심화)
 
