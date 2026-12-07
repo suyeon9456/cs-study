@@ -38,4 +38,5 @@
 - 2026-12-05: [핵심 필수 API 2회차] Web Storage API (iframe 격리/스토리지 파티셔닝/쿼터/배치 쓰기 심화)
 - 2026-12-06: [핵심 필수 API 2회차] History API (Navigation API intercept/히스토리 스택 절단/bfcache 심화)
 - 2026-12-07: [핵심 필수 API 2회차] FormData API (formdata 이벤트/빈 파일 엣지케이스/nested 필드 변환 심화)
+- 2026-12-08: [이벤트/관찰자 API 2회차] EventTarget & CustomEvent (isTrusted/composed/dispatchEvent 반환값 심화)
 
