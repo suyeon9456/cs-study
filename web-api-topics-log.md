@@ -39,4 +39,5 @@
 - 2026-12-06: [핵심 필수 API 2회차] History API (Navigation API intercept/히스토리 스택 절단/bfcache 심화)
 - 2026-12-07: [핵심 필수 API 2회차] FormData API (formdata 이벤트/빈 파일 엣지케이스/nested 필드 변환 심화)
 - 2026-12-08: [이벤트/관찰자 API 2회차] EventTarget & CustomEvent (isTrusted/composed/dispatchEvent 반환값 심화)
+- 2026-12-09: [이벤트/관찰자 API 2회차] Intersection Observer API (threshold 배열/스크롤 컨테이너 root/동적 추가 요소 관찰 심화)
 
