@@ -41,4 +41,5 @@
 - 2026-12-08: [이벤트/관찰자 API 2회차] EventTarget & CustomEvent (isTrusted/composed/dispatchEvent 반환값 심화)
 - 2026-12-09: [이벤트/관찰자 API 2회차] Intersection Observer API (threshold 배열/스크롤 컨테이너 root/동적 추가 요소 관찰 심화)
 - 2026-12-10: [이벤트/관찰자 API 2회차] MutationObserver API (previousSibling 위치 추적/characterData/디바운싱/속성 제거 구분 심화)
+- 2026-12-11: [이벤트/관찰자 API 2회차] ResizeObserver API (content-box vs border-box/루프 에러 재현/CSS @container 마이그레이션 심화)
 
