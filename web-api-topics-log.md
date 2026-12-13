@@ -44,4 +44,5 @@
 - 2026-12-11: [이벤트/관찰자 API 2회차] ResizeObserver API (content-box vs border-box/루프 에러 재현/CSS @container 마이그레이션 심화)
 - 2026-12-12: [파일/입력 API 2회차] File API & FileReader (File System Access API/blob.slice 청크 업로드/createImageBitmap 심화)
 - 2026-12-13: [파일/입력 API 2회차] Clipboard API (지연 평가 ClipboardItem/document focus 요구사항/paste 새니타이징 심화)
+- 2026-12-14: [파일/입력 API 2회차] Drag and Drop API (dragenter/leave 카운터 기법/타입 기반 수락 거부/getAsFileSystemHandle 심화)
 
