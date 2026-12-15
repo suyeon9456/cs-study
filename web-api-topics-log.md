@@ -46,4 +46,5 @@
 - 2026-12-13: [파일/입력 API 2회차] Clipboard API (지연 평가 ClipboardItem/document focus 요구사항/paste 새니타이징 심화)
 - 2026-12-14: [파일/입력 API 2회차] Drag and Drop API (dragenter/leave 카운터 기법/타입 기반 수락 거부/getAsFileSystemHandle 심화)
 - 2026-12-15: [성능/오프라인 API 2회차] Web Workers API (모듈 워커/MessageChannel 직접 통신/terminate vs close/Comlink 내부 구조 심화)
+- 2026-12-16: [성능/오프라인 API 2회차] Service Worker API & Cache API (Background Sync/push+업데이트 알림 UX/네트워크 타임아웃 전략 심화)
 
