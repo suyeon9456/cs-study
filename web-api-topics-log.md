@@ -48,4 +48,5 @@
 - 2026-12-15: [성능/오프라인 API 2회차] Web Workers API (모듈 워커/MessageChannel 직접 통신/terminate vs close/Comlink 내부 구조 심화)
 - 2026-12-16: [성능/오프라인 API 2회차] Service Worker API & Cache API (Background Sync/push+업데이트 알림 UX/네트워크 타임아웃 전략 심화)
 - 2026-12-17: [성능/오프라인 API 2회차] IndexedDB API (IDBKeyRange 범위 쿼리/multiEntry 인덱스/versionchange 탭 간 충돌 처리 심화)
+- 2026-12-18: [성능/오프라인 API 2회차] Performance API (INP 이벤트 타이밍/Server-Timing 헤더 연동/TTFB 진단/리소스 타입별 병목 식별 심화)
 
