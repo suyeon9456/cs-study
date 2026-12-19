@@ -50,4 +50,5 @@
 - 2026-12-17: [성능/오프라인 API 2회차] IndexedDB API (IDBKeyRange 범위 쿼리/multiEntry 인덱스/versionchange 탭 간 충돌 처리 심화)
 - 2026-12-18: [성능/오프라인 API 2회차] Performance API (INP 이벤트 타이밍/Server-Timing 헤더 연동/TTFB 진단/리소스 타입별 병목 식별 심화)
 - 2026-12-19: [실시간/통신 API 2회차] WebSocket API (close 코드/앱 레벨 하트비트/서브프로토콜 협상/수평 확장 심화)
+- 2026-12-20: [실시간/통신 API 2회차] Server-Sent Events (keep-alive 주석 라인/onerror 재연결 구분/close() 호출/fetch 기반 수동 파서 심화)
 
