@@ -52,4 +52,5 @@
 - 2026-12-19: [실시간/통신 API 2회차] WebSocket API (close 코드/앱 레벨 하트비트/서브프로토콜 협상/수평 확장 심화)
 - 2026-12-20: [실시간/통신 API 2회차] Server-Sent Events (keep-alive 주석 라인/onerror 재연결 구분/close() 호출/fetch 기반 수동 파서 심화)
 - 2026-12-21: [실시간/통신 API 2회차] WebRTC API (connectionState/restartIce/getStats 품질 진단/replaceTrack 심화)
+- 2026-12-22: [실시간/통신 API 2회차] Broadcast Channel API (SharedWorker와의 단일 소스 비교/Service Worker 연동/메시지 순서 보장 심화)
 
