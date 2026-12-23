@@ -54,4 +54,5 @@
 - 2026-12-21: [실시간/통신 API 2회차] WebRTC API (connectionState/restartIce/getStats 품질 진단/replaceTrack 심화)
 - 2026-12-22: [실시간/통신 API 2회차] Broadcast Channel API (SharedWorker와의 단일 소스 비교/Service Worker 연동/메시지 순서 보장 심화)
 - 2026-12-23: [UX 향상 API 2회차] Notification API (actions 버튼/renotify/getNotifications 일괄 정리/권한 사전 확인 심화)
+- 2026-12-24: [UX 향상 API 2회차] Geolocation API (Permissions 사전 확인/coords 부가 필드/에러 코드별 UX 분기/거리 기반 필터링 심화)
 
