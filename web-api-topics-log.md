@@ -58,4 +58,5 @@
 - 2026-12-25: [UX 향상 API 2회차] Web Share API (제스처 타이밍/Web Share Target 수신측/다중 파일 플랫폼 제한/타겟 앱별 필드 처리 차이 심화)
 - 2026-12-26: [UX 향상 API 2회차] Screen Wake Lock API (다중 소비자 참조 카운팅/released 동기 체크/Fullscreen API 연동/화면 단위 범위 지정 심화)
 - 2026-12-27: [UX 향상 API 2회차] Web Animations API (네이티브 ScrollTimeline/finished Promise 체이닝/updateTiming 동적 조정/commitStyles 심화)
+- 2026-12-28: [미디어/기타 API 2회차] Canvas API (Path2D 히트 테스트/willReadFrequently/save·restore 상태 스택/globalCompositeOperation 심화)
 
