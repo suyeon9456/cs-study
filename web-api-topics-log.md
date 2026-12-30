@@ -61,4 +61,5 @@
 - 2026-12-28: [미디어/기타 API 2회차] Canvas API (Path2D 히트 테스트/willReadFrequently/save·restore 상태 스택/globalCompositeOperation 심화)
 - 2026-12-29: [미디어/기타 API 2회차] Web Speech API (onboundary 단어 하이라이팅/발화 큐잉과 cancel/speaking·pending·paused 상태/메인스레드 전용 제약 심화)
 - 2026-12-30: [미디어/기타 API 2회차] Payment Request API (canMakePayment 프라이버시/shippingaddresschange 동적 갱신/merchantValidation/retry·abort 심화)
+- 2026-12-31: [미디어/기타 API 2회차] Gamepad API (Gamepad 스냅샷·getGamepads 폴링 구조/GamepadHapticActuator 진동/트리거 아날로그값·데드존 수학/포커스 요구사항과 프라이버시 심화)
 
