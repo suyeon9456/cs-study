@@ -63,4 +63,5 @@
 - 2026-12-30: [미디어/기타 API 2회차] Payment Request API (canMakePayment 프라이버시/shippingaddresschange 동적 갱신/merchantValidation/retry·abort 심화)
 - 2026-12-31: [미디어/기타 API 2회차] Gamepad API (Gamepad 스냅샷·getGamepads 폴링 구조/GamepadHapticActuator 진동/트리거 아날로그값·데드존 수학/포커스 요구사항과 프라이버시 심화)
 - 2027-01-01: [핵심 필수 API 3회차] Fetch API (ReadableStream 응답 스트리밍 소비/bodyUsed·clone() 메커니즘/keepalive 옵션/priority 힌트 심화)
+- 2027-01-02: [핵심 필수 API 3회차] DOM API (DocumentFragment 배치 삽입/TreeWalker·NodeIterator 순회/Range API 선택 영역 조작/Custom Elements 생명주기 연동 심화)
 
